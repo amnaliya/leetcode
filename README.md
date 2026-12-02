@@ -180,4 +180,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/amnaliya/leetcode/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0595-big-countries](https://github.com/amnaliya/leetcode/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
