@@ -184,5 +184,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/amnaliya/leetcode/tree/main/0175-combine-two-tables/) | Easy |
+| [0577-employee-bonus](https://github.com/amnaliya/leetcode/tree/main/0577-employee-bonus/) | Easy |
 | [0595-big-countries](https://github.com/amnaliya/leetcode/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
