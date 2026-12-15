@@ -193,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0181-employees-earning-more-than-their-managers](https://github.com/amnaliya/leetcode/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0182-duplicate-emails](https://github.com/amnaliya/leetcode/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/amnaliya/leetcode/tree/main/0183-customers-who-never-order/) | Easy |
+| [0197-rising-temperature](https://github.com/amnaliya/leetcode/tree/main/0197-rising-temperature/) | Easy |
 | [0577-employee-bonus](https://github.com/amnaliya/leetcode/tree/main/0577-employee-bonus/) | Easy |
 | [0595-big-countries](https://github.com/amnaliya/leetcode/tree/main/0595-big-countries/) | Easy |
 | [1148-article-views-i](https://github.com/amnaliya/leetcode/tree/main/1148-article-views-i/) | Easy |
